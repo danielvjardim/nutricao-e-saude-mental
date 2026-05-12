@@ -22,4 +22,5 @@ sendo os principais assuntos como saude mental, nutrientes , vitaminas e minerai
 
 
 
-comporte=se  como um especialista em nutriçao e pontue os pricipais temas para uma nutricao voltanda para manutençao da saude mental 
+comporte=se  como um especialista em nutriçao e pontue os pricipais temas para uma nutricao voltanda para manutençao da saude mental
+https://notebooklm.google.com/notebook/684639cf-60e7-43a2-88dc-a43e005195fe
